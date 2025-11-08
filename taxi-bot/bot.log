@@ -1,0 +1,36 @@
+2025-10-25 00:09:11,680 - __main__ - INFO - Таблицы базы данных созданы
+2025-10-25 00:09:12,401 - __main__ - INFO - [INFO] Application установлен для matching
+2025-10-25 00:09:12,401 - __main__ - INFO - Бот запущен
+2025-10-25 00:09:12,567 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getMe "HTTP/1.1 200 OK"
+2025-10-25 00:09:12,618 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-25 00:09:12,621 - telegram.ext.Application - INFO - Application started
+2025-10-25 00:09:18,361 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:09:18,521 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:21,824 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:09:21,949 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:25,763 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:09:25,832 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:28,355 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:09:28,429 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:34,066 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:09:34,227 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:37,447 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+I:\TS\taxi-bot\taxi-bot\handlers\driver.py:49: RuntimeWarning: coroutine 'find_matches_for_driver' was never awaited
+  find_matches_for_driver(driver.id)
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+2025-10-25 00:09:37,534 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:43,732 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:09:43,892 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:49,931 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+I:\TS\taxi-bot\taxi-bot\handlers\passenger.py:49: RuntimeWarning: coroutine 'find_matches_for_passenger' was never awaited
+  find_matches_for_passenger(passenger.id)
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+2025-10-25 00:09:50,113 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/sendMessage "HTTP/1.1 200 OK"
+2025-10-25 00:09:59,985 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:10:10,031 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:10:20,078 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:10:30,131 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:10:40,181 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:10:50,232 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:11:00,283 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
+2025-10-25 00:11:10,330 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8064880370:AAHwFVlPTDNKGyyMZ8OdMZTAQwO65qcfOXk/getUpdates "HTTP/1.1 200 OK"
